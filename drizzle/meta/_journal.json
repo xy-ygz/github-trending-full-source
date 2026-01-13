@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1768228802673,
+      "tag": "0000_omniscient_jimmy_woo",
+      "breakpoints": true
+    }
+  ]
+}
